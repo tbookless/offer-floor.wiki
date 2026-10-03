@@ -9,6 +9,14 @@ If you use a gig app for drivers where you are offered trips to move vehicles fr
 - Works offline once opened, and installs to your phone's home screen like an app.
 
 
+## Install it on your phone
+
+**iPhone:** open the link in **Safari**, tap **Share → Add to Home Screen**.
+
+**Android:** open the link in **Chrome**, tap the **⋮** menu → **Add to Home screen** (or **Install app**).
+
+From then on, open it from the home-screen icon. That keeps your saved pickups from being cleared by the browser. Use **Setup → Save backup file** now and then, and **Setup → Restore from file** if you ever switch phones.
+
 ## Example:
 
 For example, you are offered 2 trips:
