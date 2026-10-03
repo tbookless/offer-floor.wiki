@@ -26,8 +26,12 @@ Put in the Pickup locations where the trip starts. Remember to double the distan
 
 Finally, enter the offer information on the Check screen, and pick one of the locations that you entered. With the examples listed above, you can see that the $36 offer pays more per hour than the $70 offer because of the travel time to get to the pickup and the fuel expense.
 
+### Example 1:
 <img width="660" height="1434" alt="Check" src="https://github.com/user-attachments/assets/82a3d347-c4a4-4f6c-ae2e-52eace0dd33b" />
 
-<img width="660" height="1434" alt="Check2" src="https://github.com/user-attachments/assets/c03469f9-c988-4f62-8d83-ffb871ece2fe" />
+### Example 2:
+<img width="660" height="1434" alt="Check2" src="https://github.com/user-attachments/assets/516b0ff9-b0fa-49cb-afbe-413c139babba" />
+
+
 
 
