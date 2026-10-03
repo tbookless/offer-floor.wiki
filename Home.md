@@ -1,6 +1,13 @@
-# Purpose
+# Offer Floor
 
 If you use a gig app for drivers where you are offered trips to move vehicles from one place to another, it is not always immediately apparent if a trip is worth taking. What the trip app does not tell you is what your effective hourly wages will be if you include your time and gas money to get to the job.
+
+**Use it here: [tbookless.github.io/offer-floor](https://tbookless.github.io/offer-floor/)**
+
+- Runs entirely in the browser. No accounts, no analytics, no server.
+- Each driver's pickups, rates and home address are stored only on their own device.
+- Works offline once opened, and installs to your phone's home screen like an app.
+
 
 ## Example:
 
